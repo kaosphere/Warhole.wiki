@@ -1,4 +1,4 @@
-# Welcome to Warhole 
+# Welcome to Warhole Wiki
 
 Warhole is an open source project meant to enable Warhammer players to play with each other over the internet. 
 
