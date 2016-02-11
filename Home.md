@@ -1,1 +1,11 @@
-Welcome to the Warhole wiki!
+# Welcome to Warhole !!
+
+Warhole is an open source project meant to enable Warhammer players to play with each other over the internet. 
+
+Warhole doesn't provide any copyrighted content, therefore, no rule book, model stats or visual is provided in the program. However, an ergonomic interface is provided to enable the players to re-create their models in the program, build armies, and play. 
+
+* Create Models
+* Create Magical Objects
+* Create Armies
+* Play
+* Contribute to Warhole project
