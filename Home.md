@@ -1,4 +1,4 @@
-# Welcome to Warhole !!
+# Welcome to Warhole 
 
 Warhole is an open source project meant to enable Warhammer players to play with each other over the internet. 
 
@@ -7,5 +7,5 @@ Warhole doesn't provide any copyrighted content, therefore, no rule book, model 
 * [Create Models](https://github.com/kaosphere/Warhole/wiki/Create-models)
 * [Create Magical Object](https://github.com/kaosphere/Warhole/wiki/Create-Magical-Objects)
 * [Create Armies](https://github.com/kaosphere/Warhole/wiki/Create-Armies)
-* Play
+* [Play](https://github.com/kaosphere/Warhole/wiki/Playing-Warhammer-with-Warhole)
 * Contribute to Warhole project
