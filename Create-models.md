@@ -1,1 +1,1 @@
-Here begins your Warhole experience : creating models for your army.
+# Creating models for your army
