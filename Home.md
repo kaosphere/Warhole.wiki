@@ -4,7 +4,7 @@ Warhole is an open source project meant to enable Warhammer players to play with
 
 Warhole doesn't provide any copyrighted content, therefore, no rule book, model stats or visual is provided in the program. However, an ergonomic interface is provided to enable the players to re-create their models in the program, build armies, and play. 
 
-* Create Models
+* [Create Models](https://github.com/kaosphere/Warhole/wiki/Create-models)
 * Create Magical Objects
 * Create Armies
 * Play
