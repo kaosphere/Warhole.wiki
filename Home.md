@@ -8,4 +8,4 @@ Warhole doesn't provide any copyrighted content, therefore, no rule book, model 
 * [Create Magical Object](https://github.com/kaosphere/Warhole/wiki/Create-Magical-Objects)
 * [Create Armies](https://github.com/kaosphere/Warhole/wiki/Create-Armies)
 * [Play](https://github.com/kaosphere/Warhole/wiki/Playing-Warhammer-with-Warhole)
-* Contribute to Warhole project
+* [Contribute to Warhole project](https://github.com/kaosphere/Warhole/wiki/Contribute-to-Warhole)
